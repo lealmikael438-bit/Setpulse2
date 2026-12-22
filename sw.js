@@ -1,4 +1,4 @@
-const C='setpulse-v10';
+const C='setpulse-v15';
 const local=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','capa.jpg'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(C);await c.addAll(local.map(u=>new Request(u,{cache:'reload'})));
 const html=await (await c.match('index.html')).text();
